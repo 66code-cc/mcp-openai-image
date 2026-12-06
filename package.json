@@ -1,0 +1,34 @@
+{
+  "name": "mcp-openai-image",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP server for image generation, editing, and batch variants via any OpenAI-compatible gateway (Claude Code, Cursor, Cline, Windsurf, Cherry Studio).",
+  "type": "module",
+  "bin": {
+    "mcp-openai-image": "./bin/mcp-openai-image.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/mcp-openai-image.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "cursor",
+    "cline",
+    "image-generation",
+    "gpt-image",
+    "openai-compatible",
+    "66code"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
