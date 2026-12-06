@@ -28,6 +28,14 @@
     "66code"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/66code-cc/mcp-openai-image.git"
+  },
+  "homepage": "https://github.com/66code-cc/mcp-openai-image#readme",
+  "bugs": {
+    "url": "https://github.com/66code-cc/mcp-openai-image/issues"
+  },
   "engines": {
     "node": ">=20.0.0"
   }
