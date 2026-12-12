@@ -59,10 +59,10 @@ Swap `OPENAI_BASE_URL` and `OPENAI_IMAGE_MODEL` to whatever provider you prefer:
 
 This server is maintained by [66code](https://66code.cc) and works with any standard OpenAI-compatible gateway.
 
-Reference numbers verified on 66code's live public pricing endpoint (`GET https://api.66code.cc/api/v1/pricing/models`, as of 2026-12-06; live endpoint is always the source of truth):
+Reference numbers verified on 66code's live public pricing endpoint (`GET https://api.66code.cc/api/v1/pricing/models`, as of 2026-12-12; live endpoint is always the source of truth):
 
 - **Budget 1K tier (`-lite`)**: 7 exact SKUs (`gpt-image-2-lite`, `gpt-image-2.5-lite`, `gpt-image-2.5-flare-lite`, `gpt-image-2.5-sunburst-lite`, `gpt-image-2.6-lite`, `gpt-image-2.6-flare-lite`, `gpt-image-2.6-sunburst-lite`) at **¥0.005 / image** (1K only, ¥5 for 1,000 images) — useful for generating 4–10 layout/asset variants directly inside your IDE and picking the best one.
-- **Enterprise tier (`-ent`) & Nano Banana**: `gpt-image-*-ent` at **¥0.20 / image**, `nano-banana*` at **¥0.10 / image** (check the live public pricing API for real-time rates across all 145 models).
+- **Enterprise tier (`-ent`) & Nano Banana**: `gpt-image-*-ent` at **¥0.20 / image**, `nano-banana-3` at **¥0.12 / image**, earlier `nano-banana*` SKUs at **¥0.10 / image** (check the live public pricing API for real-time rates across all 149 models).
 - **Signup trial credit**: ¥0.80 account credit (equals ~160 images at the ¥0.005 1K `-lite` tier; higher tiers consume proportionally more).
 - **Region notice**: Service availability follows upstream provider supported regions (mainland China is not on the supported region list).
 
@@ -71,6 +71,12 @@ Live public endpoints (no login required):
 - Channel status: `https://api.66code.cc/api/v1/model-plaza/channel-status`
 
 ---
+
+## Related 66code-cc Open-Source Projects
+
+- [`66code-cc/66code-examples`](https://github.com/66code-cc/66code-examples) — Minimal cURL, Python (streaming), Node.js & image generation examples plus Claude Code / Codex / Cursor configs
+- [`66code-cc/ComfyUI-OpenAI-Image-Relay`](https://github.com/66code-cc/ComfyUI-OpenAI-Image-Relay) — Universal ComfyUI custom nodes for `/v1/images/generations` and masked `/v1/images/edits`
+- [`66code-cc/llm-downgrade-check`](https://github.com/66code-cc/llm-downgrade-check) — Zero-dep CLI to verify OpenAI & Anthropic relay fidelity (8 deterministic BBH + shep items)
 
 ## Development & Tests
 
