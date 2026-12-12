@@ -1,8 +1,8 @@
 # mcp-openai-image
 
-Zero-dependency **Model Context Protocol (MCP)** server that gives **Claude Code, Cursor, Cline, Windsurf, and Cherry Studio** native image generation, image editing, and concurrent A/B batch generation through **any OpenAI-compatible `/v1/images/*` gateway**.
+> **Language / 语言**：**English** | [简体中文](./README.zh-CN.md)
 
-> 零依赖 MCP 生图服务：让 Claude Code / Cursor / Cline / Cherry Studio 直接在项目目录里文生图、改图、并发批量出变体，支持 OpenAI 官方、OpenRouter、New API / Sub2API 以及任意 OpenAI 兼容网关。
+Zero-dependency **Model Context Protocol (MCP)** server that gives **Claude Code, Cursor, Cline, Windsurf, and Cherry Studio** native image generation, image editing, and concurrent A/B batch generation through **any OpenAI-compatible `/v1/images/*` gateway**.
 
 ---
 
