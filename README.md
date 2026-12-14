@@ -78,6 +78,13 @@ Live public endpoints (no login required):
 - [`66code-cc/ComfyUI-OpenAI-Image-Relay`](https://github.com/66code-cc/ComfyUI-OpenAI-Image-Relay) — Universal ComfyUI custom nodes for `/v1/images/generations` and masked `/v1/images/edits`
 - [`66code-cc/llm-downgrade-check`](https://github.com/66code-cc/llm-downgrade-check) — Zero-dep CLI to verify OpenAI & Anthropic relay fidelity (8 deterministic BBH + shep items)
 
+## Documentation, Live Pricing & Troubleshooting
+
+- **Listed on Glama MCP Directory**: [glama.ai/mcp/servers/66code-cc/mcp-openai-image](https://glama.ai/mcp/servers/66code-cc/mcp-openai-image)
+- **Commercial Image API Comparison**: [Seedream 5.5 vs Nano Banana 3 vs Grok Imagine 2.0 vs GPT-Image 2.6 Lite](https://66code.cc/en/seedream-5-5-vs-nano-banana-3-vs-gpt-image-2-6.html?utm_source=github&utm_medium=readme&utm_campaign=mcp_openai_image)
+- **Unified Image Gateway Guide**: [66code.cc/en/unified-image-generation-api.html](https://66code.cc/en/unified-image-generation-api.html?utm_source=github&utm_medium=readme&utm_campaign=mcp_openai_image) ([中文 MCP 接入指南](https://66code.cc/integrations/mcp-image-server.html))
+- **Troubleshooting**: [Fix Fake Checkerboard PNG Transparency, White Halo & 524 Timeouts](https://66code.cc/en/troubleshooting/gpt-image-transparent-background-fix.html?utm_source=github&utm_medium=readme&utm_campaign=mcp_openai_image)
+
 ## Development & Tests
 
 ```bash
