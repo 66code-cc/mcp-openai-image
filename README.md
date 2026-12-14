@@ -2,6 +2,9 @@
 
 > **Language / 语言**：**English** | [简体中文](./README.zh-CN.md)
 
+[![mcp-openai-image MCP server](https://glama.ai/mcp/servers/@66code-cc/mcp-openai-image/badges/score.svg)](https://glama.ai/mcp/servers/@66code-cc/mcp-openai-image)
+
+Browse tools, check the quality score, or test online with [MCP Inspector](https://glama.ai/mcp/inspector) on the [Glama MCP Server listing](https://glama.ai/mcp/servers/@66code-cc/mcp-openai-image).
 Zero-dependency **Model Context Protocol (MCP)** server that gives **Claude Code, Cursor, Cline, Windsurf, and Cherry Studio** native image generation, image editing, and concurrent A/B batch generation through **any OpenAI-compatible `/v1/images/*` gateway**.
 
 ---
